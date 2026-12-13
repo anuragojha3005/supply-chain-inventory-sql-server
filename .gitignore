@@ -1,0 +1,12 @@
+# SQL Server / SSMS / OS artifacts
+*.bak
+*.trn
+*.mdf
+*.ldf
+*.ndf
+*.suo
+*.user
+.vs/
+Thumbs.db
+.DS_Store
+*.log
